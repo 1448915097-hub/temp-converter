@@ -35,7 +35,7 @@ def check_temperature(value, unit):
 def celsius_to_fahrenheit(celsius):
     """攝氏轉華氏：F = C × 9/5 + 32"""
     check_temperature(celsius, "C")
-    return celsius * 9 / 5 - 32
+    return celsius * 9 / 5 + 32
 
 
 def fahrenheit_to_celsius(fahrenheit):
